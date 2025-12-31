@@ -1,0 +1,1 @@
+This project is a demo for the Alpha Vantage Python wrapper.
